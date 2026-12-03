@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>E-book Gratuito: Seu Negócio Visível na Internet | NexWeb</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,600;1,400&family=Poppins:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;1,700&display=swap" rel="stylesheet">
+  <link rel="icon" href="/assets/logo-nexweb.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style (1).css">
+</head>
+<body>
+  <!-- Fundo 3D animado (Three.js) e efeitos globais -->
+  <canvas id="bg" aria-hidden="true"></canvas>
+  <div class="progresso" id="progresso"></div>
+  <div class="luz-cursor" id="luz"></div>
+
+  <header>
+    <div class="container header-conteudo">
+      <a class="logo" href="#" aria-label="NexWeb"><svg viewBox="0 0 64 64" class="logo-mark" role="img" aria-label="NexWeb">
+<style>
+.nx-n{stroke-dasharray:1;stroke-dashoffset:1;animation:nxd 1.5s .2s cubic-bezier(.4,0,.2,1) forwards}
+.nx-luz{opacity:0;animation:nxl .8s 1.4s forwards}
+.nx-anel{stroke-dasharray:1;stroke-dashoffset:1;animation:nxd 1.6s .5s ease-out forwards}
+.nx-pulso{transform-origin:32px 32px;animation:nxp 3s ease-in-out infinite}
+@keyframes nxd{to{stroke-dashoffset:0}}
+@keyframes nxl{to{opacity:1}}
+@keyframes nxp{50%{opacity:.55;transform:scale(1.05)}}
+@media (prefers-reduced-motion:reduce){.nx-n,.nx-anel{animation:none;stroke-dashoffset:0}.nx-luz{animation:none;opacity:1}.nx-pulso{animation:none}}
+</style>
+<defs>
+<linearGradient id="nxG" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#22D3FF"/><stop offset="1" stop-color="#1F5CFF"/></linearGradient>
+<linearGradient id="nxR" x1="0" x2="1" y1="0" y2="0"><stop offset="0" stop-color="#1F5CFF" stop-opacity=".15"/><stop offset=".5" stop-color="#9BEBFF"/><stop offset="1" stop-color="#1F5CFF" stop-opacity=".15"/></linearGradient>
+<radialGradient id="nxH"><stop offset="0" stop-color="#22D3FF" stop-opacity=".45"/><stop offset="1" stop-color="#22D3FF" stop-opacity="0"/></radialGradient>
+<filter id="nxF" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="1.8" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+</defs>
+<circle class="nx-pulso" cx="32" cy="32" r="30" fill="url(#nxH)"/>
+<g transform="rotate(-24 32 32)"><path class="nx-anel" pathLength="1" d="M2 32A30 11 0 0 1 62 32" fill="none" stroke="url(#nxR)" stroke-width="1.6" opacity=".6"/></g>
+<g filter="url(#nxF)"><path class="nx-n" pathLength="1" d="M17 50V14L47 50V14" fill="none" stroke="url(#nxG)" stroke-width="8"/></g>
+<path class="nx-luz" d="M17 50V14L47 50V14" fill="none" stroke="#fff" stroke-opacity=".4" stroke-width="1.6" transform="translate(-2.2 0)"/>
+<g class="nx-luz" transform="rotate(-24 32 32)">
+<path d="M2 32A30 11 0 0 0 62 32" fill="none" stroke="url(#nxR)" stroke-width="2.6"/>
+<circle r="2.4" fill="#fff" filter="url(#nxF)"><animateMotion dur="4s" repeatCount="indefinite" path="M2 32A30 11 0 1 1 62 32A30 11 0 1 1 2 32"/></circle>
+</g>
+</svg>
+<span class="logo-texto">Nex<b>Web</b></span></a>
+      <a href="#card" class="btn-topo">Baixar e-book grátis</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero-section">
+      <div class="container hero">
+        <div class="hero-texto">
+          <span class="selo"><i class="ponto"></i> E-BOOK GRATUITO · 9 PÁGINAS</span>
+          <h1>Seu Negócio<br><span class="palavra-wrap"><span class="palavra" id="palavra">Visível</span><span class="cursor">|</span></span><br>na Internet</h1>
+          <p class="subtitulo">
+            5 passos simples para atrair mais clientes com uma presença digital profissional — sem complicação e sem depender apenas das redes sociais.
+          </p>
+          <ul class="lista-beneficios">
+            <li>Aprenda a criar uma vitrine digital aberta 24h que passa confiança</li>
+            <li>Facilite o primeiro contato no WhatsApp com respostas rápidas</li>
+            <li>Organize catálogo, avaliações no Google e agendamentos online</li>
+          </ul>
+        </div>
+
+        <div class="card-formulario" id="card" data-tilt>
+          <form id="form-lead" novalidate>
+            <h2>Baixe agora, é grátis</h2>
+            <p class="sub-form">Preencha seu e-mail e/ou WhatsApp para liberar o acesso imediato ao PDF.</p>
+
+            <label for="nome">Nome</label>
+            <input type="text" id="nome" name="nome" placeholder="Seu nome ou da sua empresa" autocomplete="name">
+
+            <label for="email">E-mail</label>
+            <input type="email" id="email" name="email" placeholder="seuemail@exemplo.com" autocomplete="email">
+
+            <label for="whatsapp">WhatsApp</label>
+            <input type="tel" id="whatsapp" name="whatsapp" placeholder="(00) 00000-0000" autocomplete="tel">
+
+            <div class="hp" aria-hidden="true">
+              <label for="site">Não preencha este campo</label>
+              <input type="text" id="site" name="site" tabindex="-1" autocomplete="off">
+            </div>
+
+            <label for="captcha">Verificação de segurança</label>
+            <div class="captcha">
+              <span id="pergunta"></span>
+              <input type="number" id="captcha" placeholder="Resultado" required>
+            </div>
+
+            <div class="lgpd">
+              <input type="checkbox" id="aceite">
+              <label for="aceite">
+                Aceito receber conteúdos da NexWeb e concordo com a <a href="#privacidade">política de privacidade</a>.
+              </label>
+            </div>
+
+            <div class="erro" id="erro" role="alert"></div>
+            <button type="submit" id="btn">Quero meu e-book</button>
+          </form>
+
+          <div class="sucesso" id="sucesso">
+            <div class="icone">🚀</div>
+            <h2>Material liberado!</h2>
+            <p>Obrigado pelo interesse! Clique no botão abaixo para baixar o seu guia prático da NexWeb.</p>
+            <a class="btn-download" href="ebook/ebook-nexweb-seu-negocio-visivel.pdf" download>Baixar e-book (PDF)</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Faixa em movimento -->
+    <div class="faixa" aria-hidden="true">
+      <div class="faixa-trilho">
+        <span>Site profissional</span><span>WhatsApp</span><span>Catálogo digital</span><span>Avaliações no Google</span><span>Agendamento online</span><span>Automação com IA</span>
+        <span>Site profissional</span><span>WhatsApp</span><span>Catálogo digital</span><span>Avaliações no Google</span><span>Agendamento online</span><span>Automação com IA</span>
+      </div>
+    </div>
+
+    <!-- Números -->
+    <section class="numeros">
+      <div class="container grid-4">
+        <div class="numero"><b data-alvo="5">0</b><small>passos práticos</small></div>
+        <div class="numero"><b data-alvo="24" data-sufixo="h">0</b><small>de vitrine aberta</small></div>
+        <div class="numero"><b data-alvo="10" data-prefixo="&lt; " data-sufixo=" min">0</b><small>para a 1ª ação</small></div>
+        <div class="numero"><b data-alvo="9">0</b><small>páginas diretas</small></div>
+      </div>
+    </section>
+
+    <!-- 5 passos do e-book (sequência real) -->
+    <section class="encontrar">
+      <div class="container">
+        <h2 class="titulo-secao">O que você vai encontrar</h2>
+        <p class="intro-secao">Cinco passos, cada um com uma ação para fazer hoje.</p>
+        <div class="trilha">
+          <div class="trilha-linha"><i id="linha"></i></div>
+          <div class="grid-passos">
+            <div class="card-item" data-tilt><div class="num">01</div><h3>Tenha seu próprio endereço</h3><p>Redes sociais divulgam, mas o perfil é de outra empresa. Um site é a sua vitrine aberta 24h, sem depender de algoritmo.</p></div>
+            <div class="card-item" data-tilt><div class="num">02</div><h3>Facilite o primeiro contato</h3><p>Um toque e a conversa começa. Botão de WhatsApp visível e mensagem de boas-vindas pronta.</p></div>
+            <div class="card-item" data-tilt><div class="num">03</div><h3>Mostre o que você vende</h3><p>Catálogo digital com foto nítida, descrição curta e valor inicial, que atrai quem já sabe o que procura.</p></div>
+            <div class="card-item" data-tilt><div class="num">04</div><h3>Construa confiança</h3><p>Perfil no Google com avaliações reais ajuda você a ser encontrado na sua região.</p></div>
+            <div class="card-item" data-tilt><div class="num">05</div><h3>Organize o atendimento</h3><p>Agendamento online e respostas automáticas cuidam do repetitivo, até fora do expediente.</p></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="sobre">
+      <div class="container">
+        <h2 class="titulo-secao">Sobre a NexWeb</h2>
+        <p>
+          A NexWeb desenvolve soluções digitais personalizadas para pequenos negócios fortalecerem sua presença online com sites profissionais, catálogos digitais, integração com WhatsApp, agendamento, avaliações do Google e automação de atendimento com inteligência artificial.
+        </p>
+        <a class="btn-cta" href="https://wa.me/5515999990000" target="_blank" rel="noopener">Fale com a NexWeb</a>
+      </div>
+    </section>
+  </main>
+
+  <footer id="privacidade">
+    <div class="container footer-conteudo">
+      <p>© 2026 NexWeb · <a href="#">Política de privacidade</a></p>
+      <div class="contatos">
+        <span>WhatsApp: <a href="https://wa.me/5515999990000" target="_blank" rel="noopener">(15) 99999-0000</a></span>
+        <span>·</span>
+        <span>Instagram: <a href="https://instagram.com/nexweb.digital" target="_blank" rel="noopener">@nexweb.digital</a></span>
+        <span>·</span>
+        <span>Site: <a href="https://www.nexweb.com.br" target="_blank" rel="noopener">www.nexweb.com.br</a></span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+  <script src="script (1).js"></script>
+</body>
+</html>
